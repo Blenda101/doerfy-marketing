@@ -37,7 +37,7 @@ Read these in order. Don't skip. Don't summarize from memory — read the source
 | **Life Story Coaching Method v3.0** | `docs/knowledge/Theme/v1_theme/Life_Story_Coaching_Method.md` | Master methodology document. The single source of truth. Read at least Modules 1–8 (foundations) and Module 22 (Manifesto operationalization). |
 | **Improvement Space (canonical)** | `docs/framework/coaching/improvement-space.md` | The third dimension — CSD/CDC. This is the differentiating concept many competitors can't claim. |
 | **Elevation Framework** | `docs/framework/coaching/elevation-framework.md` | Plan/Review/Do at altitudes. Useful for explaining the Cadence rhythms. |
-| **ACT framework (4 ACTs)** | `docs/framework/coaching/ACT.md` | Vision → Mission → Values → Strategy. The site's "what is the Method" explanation will reference this. |
+| **ACT framework (Prologue + 3 ACTs)** | `docs/framework/coaching/ACT.md` | Values (Prologue) → Vision → Mission → Strategy. The site's "what is the Method" explanation will reference this. |
 
 ### 3. Public-facing methodology pieces (for direct content lifting)
 
@@ -52,7 +52,7 @@ Read these in order. Don't skip. Don't summarize from memory — read the source
 | Doc | Path | Why |
 |---|---|---|
 | Consumer framework overview | `docs/framework/consumer/doerfy-consumer-framework.md` | The aerial view of Life Coach work. |
-| Life Story ACTs | `docs/framework/consumer/life-story-acts.md` | How the 4 ACTs work for individual Doers. |
+| Life Story ACTs | `docs/framework/consumer/life-story-acts.md` | How the Prologue and 3 ACTs work for individual Doers. |
 | Strategy Building | `docs/framework/consumer/strategy-building.md` | The keystone act. |
 | Outcome Space | `docs/framework/consumer/outcome-space.md` | The Outcome Pyramid (Theme → Mega Do → Project → Todo). |
 | Action Space | `docs/framework/consumer/action-space.md` | The Action Funnel (7 stages from Todo Queue → Done). |
@@ -210,7 +210,7 @@ The site should be small and focused for pre-launch. Suggested initial pages:
 
 ### Required
 - **Home** — hero, methodology peek, manifesto teaser, Doey introduction, beta signup CTA (multiple placements)
-- **The Method** — what is the Doerfy Method (4 ACTs, 3 Dimensions, Cadence, 6 Doer Types)
+- **The Method** — what is the Doerfy Method (Prologue + 3 ACTs, 3 Dimensions, Cadence, 6 Doer Types)
 - **The Manifesto** — full 10 principles, rendered editorially
 - **About / Why Doerfy** — origin story, founder POV (Gabriel's "Coming Out of the Basement" framing if appropriate)
 - **Beta** — dedicated signup page with extended survey
@@ -377,10 +377,10 @@ Every one of these phrases violates the voice rules in this guide. They appear o
 ### Methodology accuracy problems
 
 - **"Mega Do: Major life initiatives"** — the canonical phrasing is *identity-level outcomes*. "Major life initiatives" is close but loses the identity layer that makes Mega Do distinct.
-- **"Theme: Your life vision and mission"** — wrong. The Theme is the *master story* containing 4 ACTs (Vision, Mission, Values, Strategy) + Life Areas. Vision and Mission are two of the four ACTs, not the whole Theme.
+- **"Theme: Your life vision and mission"** — wrong. The Theme is the *master story* containing a Prologue (Values), 3 ACTs (Vision, Mission, Strategy) and Life Areas. Vision and Mission are two of the three ACTs, not the whole Theme.
 - **Improvement Space framed only as "Continuously Get Better"** — misses the CSD/CDC vocabulary (Capture/Stage/Deliver operationally; Conception/Discernment/Cadence philosophically) that's the actual content of the third dimension.
 - **Plan/Review/Do shown as a cycle** — misses the Elevation Framework's whole point. These are altitudes (10k / 5k / 0 ft), not a circular workflow. The methodology document is explicit about this.
-- **"Tools / Methods / Practices" framing at the top** — this isn't how the methodology decomposes. Doerfy has Three Dimensions (Outcome / Action / Improvement Space), 4 ACTs, the Outcome Pyramid, the Action Funnel, and the Cadence rhythms. "Tools / Methods / Practices" is invented framing that doesn't appear in canon.
+- **"Tools / Methods / Practices" framing at the top** — this isn't how the methodology decomposes. Doerfy has Three Dimensions (Outcome / Action / Improvement Space), a Prologue and 3 ACTs, the Outcome Pyramid, the Action Funnel, and the Cadence rhythms. "Tools / Methods / Practices" is invented framing that doesn't appear in canon.
 - **Footer says © 2024** — stale. Current year is 2026.
 
 ### What's salvageable

@@ -21,7 +21,7 @@ const PRINCIPLES = [
   {
     roman: 'I',
     title: 'Design the life you truly desire.',
-    body: 'A life that is not designed is a life that is defaulted into. The Doer chooses. The Doer authors. Theme design is the Doer\'s GPS — a clear, adaptable destination built from Vision, Mission, Values, and Strategy. It reroutes when life changes. It never loses the destination. Before the goals, before the work, before the optimization — the Doer answers the only question that matters: what is the life I am trying to build? Without that answer, the rest is motion without meaning.',
+    body: 'A life that is not designed is a life that is defaulted into. The Doer chooses. The Doer authors. Theme design is the Doer\'s GPS — a clear, adaptable destination built from Values, Vision, Mission, and Strategy. It reroutes when life changes. It never loses the destination. Before the goals, before the work, before the optimization — the Doer answers the only question that matters: what is the life I am trying to build? Without that answer, the rest is motion without meaning.',
   },
   {
     roman: 'II',

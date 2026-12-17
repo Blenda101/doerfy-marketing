@@ -181,7 +181,7 @@ export default function MeetDoeyPage() {
             </p>
             <div className="space-y-0">
               {[
-                { space: 'Theme Builder', persona: 'Socratic life coach', desc: 'Draws out your Vision, Mission, Values, and Strategy through questions. Never tells you what you want.' },
+                { space: 'Theme Builder', persona: 'Socratic life coach', desc: 'Draws out your Values, Vision, Mission, and Strategy through questions. Never tells you what you want.' },
                 { space: 'Outcome Space', persona: 'Life-area goal strategist', desc: 'Helps you shape Mega Dos, Projects, and Todos with clear done-states and honest scope.' },
                 { space: 'Action Funnel', persona: 'Prioritization partner', desc: 'Cuts through the noise. Surfaces what matters this week, today, right now.' },
                 { space: 'Knowledge Base', persona: 'Writing partner + connector', desc: 'Drafts posts, notes, canvases — with your full Theme and life context as background.' },
