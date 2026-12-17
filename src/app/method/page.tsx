@@ -93,20 +93,20 @@ export default function MethodPage() {
                 <p className="font-display text-base italic text-ink-muted mb-5">Discover and author the life you truly desire.</p>
                 <p className="text-base leading-relaxed text-ink-muted font-light mb-5">
                   Most lives are inherited from circumstance. The Doer chooses. Working with Doey, our persistent AI coach,
-                  you walk through the <strong className="font-medium text-ink">Four ACTs of Life Design</strong> — Vision, Mission, Values, and Strategy —
+                  you walk through the <strong className="font-medium text-ink">Prologue and three ACTs of Life Design</strong> — Values, then Vision, Mission, and Strategy —
                   using a Socratic conversation grounded in the deepest coaching traditions. The output is a written <strong className="font-medium text-ink">Script</strong> — your master story.
                 </p>
                 <div className="bg-manifesto rounded-xl p-5">
-                  <p className="text-xs font-semibold tracking-widest uppercase text-purple-light mb-4">The Four ACTs</p>
+                  <p className="text-xs font-semibold tracking-widest uppercase text-purple-light mb-4">The Prologue and Three ACTs</p>
                   <div className="space-y-3">
                     {[
-                      { act: 'Act I', name: 'Vision', desc: 'Your 5–10 year picture. The life you are building.' },
-                      { act: 'Act II', name: 'Mission', desc: 'Your 3–5 year campaign toward that Vision.' },
-                      { act: 'Act III', name: 'Values', desc: 'The principles that govern how you work across every domain.' },
-                      { act: 'Act IV', name: 'Strategy', desc: 'The keystone. How you specifically execute this year.' },
+                      { act: 'Prologue', name: 'Values', desc: 'The non-negotiables that guide your choices.' },
+                      { act: 'Act I', name: 'Vision', desc: 'The life you\'re building (5–10 years).' },
+                      { act: 'Act II', name: 'Mission', desc: 'Your core purpose and focus (3–5 years).' },
+                      { act: 'Act III', name: 'Strategy', desc: 'Your game plan to live out your mission.' },
                     ].map(a => (
                       <div key={a.act} className="flex items-baseline gap-3">
-                        <span className="text-xs text-purple-light/50 w-12 flex-shrink-0 font-medium">{a.act}</span>
+                        <span className="text-xs text-purple-light/50 w-16 flex-shrink-0 font-medium">{a.act}</span>
                         <span className="font-display text-sm italic text-white/70">{a.name}</span>
                         <span className="text-xs text-white/30 ml-auto hidden md:block">{a.desc}</span>
                       </div>
@@ -287,7 +287,7 @@ export default function MethodPage() {
                 { name: 'The Review', time: '30–45 min weekly', altitude: '5k ft — tactical', desc: 'The most important rhythm. Capture catch-up, Done audit, Doing(7) reset, Theme glance.' },
                 { name: 'The Tune-Up', time: '60–90 min monthly', altitude: 'Mid-high', desc: 'Wheel re-rate, Mega Do review, Goal check, Knowledge sweep.' },
                 { name: 'The Reset', time: '2–3 hours quarterly', altitude: '10k ft — strategic', desc: 'Full Strategy refresh. Mega Do harvest. Three priority Mega Dos for the next quarter.' },
-                { name: 'The Re-Authoring', time: 'Full day annually', altitude: 'Stratosphere', desc: 'Read last year\'s Script. Watch last year\'s Story. Revisit all Four ACTs. Re-author.' },
+                { name: 'The Re-Authoring', time: 'Full day annually', altitude: 'Stratosphere', desc: 'Read last year\'s Script. Watch last year\'s Story. Revisit your Values and all three ACTs. Re-author.' },
               ].map((r, i) => (
                 <div key={r.name} className={`py-5 flex items-baseline gap-6 ${i < 4 ? 'border-b border-bone' : ''}`}>
                   <div className="w-28 flex-shrink-0">

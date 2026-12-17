@@ -34,7 +34,7 @@ These two perspectives are not nested inside each other. The OS (Improvement Spa
 
 ### The Three Phases (Core Framework)
 
-**Design** is where the life becomes intentional. With Doey, the persistent AI coach who lives across every space in the product, the Doer works through the Four ACTs — Vision, Mission, Values, Strategy — using a Socratic conversation grounded in decades of coaching tradition: GROW, Ikigai, ACT, SMART, OKR. The output is a written Script: the master story of the life the Doer intends to build.
+**Design** is where the life becomes intentional. With Doey, the persistent AI coach who lives across every space in the product, the Doer works through the Prologue and three ACTs — Values, then Vision, Mission, Strategy — using a Socratic conversation grounded in decades of coaching tradition: GROW, Ikigai, ACT, SMART, OKR. The output is a written Script: the master story of the life the Doer intends to build.
 
 **Visualize** is where the designed life becomes seeable, and is kept visible. The Script is rendered into Storyboards and Movies the Doer can watch. Goals become instrumented cards. The Outcome Pyramid is a graph. The Action Funnel is a shape. Visualization is not a feature — it is a phase of the method and a quality that runs through every screen.
 
@@ -75,7 +75,7 @@ The Improvement Space is the CIM — the **Continuous Improvement Model** — an
 
 | Phase | OS role | Primary activities |
 |---|---|---|
-| **Design** | Mostly planning; capturing and COP-ing ideas into Theme and Stories | Capture new ideas for Vision/Mission/Values/Strategy; COP them into the design; commit the ones that belong in Outcome Pyramid |
+| **Design** | Mostly planning; capturing and COP-ing ideas into Theme and Stories | Capture new ideas for Values/Vision/Mission/Strategy; COP them into the design; commit the ones that belong in Outcome Pyramid |
 | **Visualize** | Generating and reviewing visual outputs | Wheel ratings, Storyboard renders, Movie generation, Goals check-ins, Reports and data visualization, Knowledge connections |
 | **Do** | Full operational mode — the OS running at 100% | Capture (always on) → COP → Commit → Do (70%) + Review (20%) + Plan (10%) |
 
@@ -91,7 +91,7 @@ The Improvement Space is the CIM — the **Continuous Improvement Model** — an
  Author the life          Make it seeable          Execute it
 
  Theme Builder            Story tab                Outcome Space (Plan)
- Four ACTs + Script       Storyboard, Movie        + Action Space (Act)
+ Prologue, 3 ACTs, Script Storyboard, Movie        + Action Space (Act)
  Doey as Life/Biz Coach   Goals tab
 ```
 
@@ -254,14 +254,14 @@ The width caps are the method's commitment discipline: narrowing from unlimited 
 **Three tabs:**
 
 #### Script tab
-Where the Four ACTs are authored through Doey's Socratic coaching:
+Where the Prologue and three ACTs are authored through Doey's Socratic coaching:
 
 - **Profile** — structured facts about who the Doer is: context, working style, constraints. Injected into every Doey conversation at every level of the product as universal coaching context.
 - **Wheel of Life** (Personal) / **Wheel of Focus** (Business) — rate each life/focus area 1–10 for satisfaction, then rank by importance. Combined Rate + Rank produces the **Priority Score** — surfaces the most under-served areas. Runs at the Monthly Tune-Up cadence.
+- **Prologue — Values** — the Doer's personal non-negotiables. Distinct from the Doer Manifesto (which is the Method's creed). Each Value is paired with an action sentence: what honoring it looks like in practice.
 - **Act I — Vision** — the 5–10 year picture of the life or business being built. Evocative, not yet specific outcomes.
 - **Act II — Mission** — the 3–5 year campaign toward the Vision. Time-bound and completable (more like a NASA mission than a corporate mission statement). Refreshed annually.
-- **Act III — Values** — the Doer's personal non-negotiables. Distinct from the Doer Manifesto (which is the Method's creed). Each Value is paired with an action sentence: what honoring it looks like in practice.
-- **Act IV — Strategy** — the load-bearing ACT. The keystone that connects Theme inputs (Vision, Mission, Values) to Theme outputs (Goals, first Mega Dos). Answers: *"Given my Vision, Mission, and Values — how will I specifically execute this year?"* Includes team composition as a core element. Refreshed at each Quarterly Reset.
+- **Act III — Strategy** — the load-bearing ACT. The keystone that connects Theme inputs (Values, Vision, Mission) to Theme outputs (Goals, first Mega Dos). Answers: *"Given my Values, Vision, and Mission — how will I specifically execute this year?"* Includes team composition as a core element. Refreshed at each Quarterly Reset.
 
 **Strategy generates three parallel streams (not hierarchically nested):**
 - Goals (achievement, habit, metric, or elimination shapes)
@@ -540,7 +540,7 @@ The **CIM (OS)** is what makes the second brain useful: the loop that keeps exec
 
 **What it is:** The instrumented, trackable form of Strategy outputs — measurable commitments with targets, cadences, and progress tracking.
 
-**Method role:** Strategy outputs from Act IV, surfaced in the Theme Builder's Goals tab and tracked throughout the Doerfy Cadence. Cross-referenced to Outcome Planning Stories via Labels.
+**Method role:** Strategy outputs from Act III, surfaced in the Theme Builder's Goals tab and tracked throughout the Doerfy Cadence. Cross-referenced to Outcome Planning Stories via Labels.
 
 **Two modes by workspace type:**
 
@@ -646,7 +646,7 @@ Same Doey, different scope. Every module in the product follows this pattern (ex
 
 **What it is:** The collaborative layer — shared workspaces and projects for teams, partnerships, and client work.
 
-**Method role:** The Team dimension of Strategy (Act IV). Embodies Manifesto Principle VIII: "Build a team for collective intelligence and effort."
+**Method role:** The Team dimension of Strategy (Act III). Embodies Manifesto Principle VIII: "Build a team for collective intelligence and effort."
 
 **Separation of concerns in an Organization:**
 - **Shared modules** (visible to the whole team): Theme, Stories, Spaces
@@ -823,7 +823,7 @@ The Annual's Mission shapes the Quarterly's Mega Dos. The Quarterly's Strategy s
 
 - Daily check-ins with Doey (morning: set Do Today; evening: close the day)
 - Mission (Act II) drafted on Day 3 prompt
-- Values (Act III) drafted on Day 5 prompt
+- Values (Prologue) drafted on Day 5 prompt
 - First Weekly Review attended on Day 7 — full ritual runs with Doey leading
 - First Story rendered after Script has more complete ACTs
 
@@ -845,7 +845,7 @@ The Annual's Mission shapes the Quarterly's Mega Dos. The Quarterly's Strategy s
 | Timeframe | Milestone |
 |---|---|
 | End of Session 1 | Doer Type, Theme, Wheel, Vision, Mega Do, Project, Doing(7), scheduled Review |
-| End of Day 7 | Four ACTs drafted, Story rendered, first Weekly Review attended, first Task Done |
+| End of Day 7 | Prologue and three ACTs drafted, Story rendered, first Weekly Review attended, first Task Done |
 | End of Day 30 | First Monthly Tune-Up, Wheel re-rated, pyramid expanded |
 | End of Day 90 | First Quarterly Reset, practicing Doer |
 
@@ -860,11 +860,11 @@ The Annual's Mission shapes the Quarterly's Mega Dos. The Quarterly's Strategy s
 | **Doer** | The user; the person living the Method. Capitalized when used as a defined role. |
 | **Doey** | The persistent AI coach (to the Doer); AI agent in the CIM loop (to the system). One identity, one memory, across every space. Never "the Doey." |
 | **Theme** | The Doer's authored life as a master story. Apex of the Outcome Pyramid. One per user. |
-| **The Four ACTs** | Vision · Mission · Values · Strategy — the four elements of life design. |
+| **The Prologue and three ACTs** | Prologue: Values. ACTs: Vision · Mission · Strategy. The four elements of life design. |
 | **Vision** | 5–10 year picture. Destination. |
 | **Mission** | 3–5 year campaign. Direction. Time-bound and completable. |
-| **Values** | The Doer's own non-negotiables. (Different from the Doer Manifesto, which is the Method's creed.) |
-| **Strategy** | Act IV — the keystone ACT. Connects Theme inputs to Theme outputs. Generates Goals, first Mega Dos. |
+| **Values** | The Prologue. The Doer's own non-negotiables. (Different from the Doer Manifesto, which is the Method's creed.) |
+| **Strategy** | Act III — the keystone ACT. Connects Theme inputs to Theme outputs. Generates Goals, first Mega Dos. |
 | **Mega Do** | Identity-level outcome. Who you are becoming. Not shipped — become. |
 | **Project** | Shippable deliverable. Finite. Clear definition of done. |
 | **Todo** | Work stream within a Project. Outcome statement. Bridges to Action Space when Active. |
@@ -937,8 +937,8 @@ These distinctions generate the most confusion in development and coaching:
 Both are called "Stories" but they serve different layers and live in different surfaces.
 
 **Goals as Strategy output vs. Goals as an ACT**
-— As of v3.0, Goals are *outputs* of Strategy (Act IV), not an ACT themselves.
-— The Four ACTs are Vision, Mission, Values, Strategy. Goals flow from Strategy.
+— As of v3.0, Goals are *outputs* of Strategy (Act III), not an ACT themselves.
+— Values is the Prologue; the three ACTs are Vision, Mission, Strategy. Goals flow from Strategy.
 
 **Todo vs. Task**
 — A Todo is a *work stream* (outcome statement). It plans.
@@ -951,7 +951,7 @@ Both are called "Stories" but they serve different layers and live in different 
 
 **Doer Manifesto vs. Values**
 — The Doer Manifesto is the *Method's* ten principles (fixed for everyone).
-— Values (Act III) are *the Doer's own* non-negotiables (unique per user).
+— Values (the Prologue) are *the Doer's own* non-negotiables (unique per user).
 
 **Doey vs. Doerfy**
 — Doey is the AI coach. Doerfy is the platform. Never interchangeable.

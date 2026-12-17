@@ -75,11 +75,11 @@ const MODULES: Record<ModuleKey, ModuleInfo> = {
     name: 'Theme Builder',
     space: 'Design Phase',
     tagline: 'Author the life you intend to build.',
-    desc: 'The top-level authoring environment where your life becomes intentional. With Doey, you work through the Four ACTs — Vision, Mission, Values, Strategy — to produce a written Script: your master story.',
+    desc: 'The top-level authoring environment where your life becomes intentional. With Doey, you work through a Prologue and three ACTs — Values, then Vision, Mission, Strategy — to produce a written Script: your master story.',
     phase: 'Design',
     color: '#5B47D9',
     bgColor: 'rgba(91,71,217,0.1)',
-    features: ['Four ACTs: Vision · Mission · Values · Strategy', 'Wheel of Life / Wheel of Focus', 'Storyboards, Movies, and Banners', 'Goals & Habits / OKRs as Strategy outputs'],
+    features: ['Prologue: Values', 'Three ACTs: Vision · Mission · Strategy', 'Wheel of Life / Wheel of Focus', 'Storyboards, Movies, and Banners', 'Goals & Habits / OKRs as Strategy outputs'],
   },
   stories: {
     name: 'Stories',
@@ -605,10 +605,10 @@ export default function Home() {
               <div className="grid md:grid-cols-[2fr_3fr] gap-14 items-center">
                 <div>
                   <h3 className="font-display text-[clamp(26px,3vw,40px)] font-medium text-ink mb-5 leading-tight">Author the life you intend to live.</h3>
-                  <p className="text-sm leading-relaxed text-ink-muted font-light mb-8">Before you manage tasks, you design a life. Start with the Wheel of Life to rate where you are in each life area. Then continue with Doey, working through the Four ACTs — Vision, Mission, Values, Strategy — to produce a written Script: your master story. Next step is to visualize your story.</p>
+                  <p className="text-sm leading-relaxed text-ink-muted font-light mb-8">Before you manage tasks, you design a life. Start with the Wheel of Life to rate where you are in each life area. Then continue with Doey, working through a Prologue and three ACTs — Values, then Vision, Mission, Strategy — to produce a written Script: your master story. Next step is to visualize your story.</p>
                   <div className="space-y-4">
                     {[
-                      { name: 'Theme Builder', desc: 'Four ACTs + your written Script' },
+                      { name: 'Theme Builder', desc: 'Prologue, three ACTs + your written Script' },
                       { name: 'Wheel of Life', desc: 'Rate and rank your Life Areas' },
                       { name: 'Doey — Life Coach', desc: 'AI coaching that asks, not just answers' },
                     ].map(t => (
@@ -618,7 +618,7 @@ export default function Home() {
                       </div>
                     ))}
                   </div>
-                  <p className="text-[10px] font-semibold tracking-widest uppercase text-ink-faint/50 mt-6">Theme Builder · Wheel of Life · Four ACTs</p>
+                  <p className="text-[10px] font-semibold tracking-widest uppercase text-ink-faint/50 mt-6">Theme Builder · Wheel of Life · Prologue + Three ACTs</p>
                 </div>
                 <DesignMockup />
               </div>
@@ -1083,7 +1083,7 @@ export default function Home() {
               {/* Left column: I – V */}
               <div className="md:border-r border-bone">
                 {[
-                  { num: 'I', title: 'Design the life you truly desire.', excerpt: 'Theme design is the Doer\'s GPS — a clear, adaptable destination set by Vision, Mission, Values, and Strategy. It reroutes. It never loses the destination.' },
+                  { num: 'I', title: 'Design the life you truly desire.', excerpt: 'Theme design is the Doer\'s GPS — a clear, adaptable destination set by Values, Vision, Mission, and Strategy. It reroutes. It never loses the destination.' },
                   { num: 'II', title: 'Visualize the life you design.', excerpt: 'Doers keep their Theme stories in front of them — a daily visual connection to their why, where, and how.' },
                   { num: 'III', title: 'Theme all your lives.', excerpt: 'Life has many facets. The Doer\'s Personal, Business, and Spiritual lives are not separate — they are dimensions of one master story.' },
                   { num: 'IV', title: 'Capture the Outcomes and Actions at conception.', excerpt: 'The thought is most alive at the moment it is born. The mind is for thinking; the system is for keeping.' },

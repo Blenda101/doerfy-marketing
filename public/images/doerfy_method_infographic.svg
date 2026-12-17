@@ -163,7 +163,7 @@
 <!-- I -->
 <text x="208" y="1242" text-anchor="end" font-family="Georgia,serif" font-size="28" font-style="italic" font-weight="600" fill="#7C5CFF">I.</text>
 <text x="220" y="1242" font-family="system-ui,-apple-system,sans-serif" font-size="13" font-weight="700" fill="white">Design the life you truly desire.</text>
-<text font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="white" fill-opacity="0.5" font-style="italic"><tspan x="220" y="1262">Theme design is the Doer&#x2019;s GPS &#x2014; a clear, adaptable destination</tspan><tspan x="220" dy="15">set by Vision, Mission, Values, and Strategy. It never loses the destination.</tspan></text>
+<text font-family="system-ui,-apple-system,sans-serif" font-size="11" fill="white" fill-opacity="0.5" font-style="italic"><tspan x="220" y="1262">Theme design is the Doer&#x2019;s GPS &#x2014; a clear, adaptable destination</tspan><tspan x="220" dy="15">set by Values, Vision, Mission, and Strategy. It never loses the destination.</tspan></text>
 <rect x="120" y="1295" width="555" height="1" fill="white" fill-opacity="0.06"/>
 <!-- II -->
 <text x="208" y="1333" text-anchor="end" font-family="Georgia,serif" font-size="28" font-style="italic" font-weight="600" fill="#7C5CFF">II.</text>
