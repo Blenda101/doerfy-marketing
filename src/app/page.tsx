@@ -1206,6 +1206,7 @@ export default function Home() {
               { label: 'Manifesto', href: '/manifesto' },
               { label: 'Meet Doey', href: '/meet-doey' },
               { label: 'Beta', href: '#beta' },
+              { label: 'Download', href: '/download' },
               { label: 'Privacy', href: '/privacy' },
               { label: 'Terms', href: '/terms' },
             ].map(l => (
