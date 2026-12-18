@@ -130,10 +130,11 @@ export default function MethodPage() {
                   Your Goals become trackable, instrumented commitments. Visualization is not a phase that ends — it is a quality that
                   runs through every layer of the Method, keeping the design alive while you work.
                 </p>
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                   {[
                     { label: 'Theme Visual Story', desc: 'Storyboards, banners, Movies — the designed life rendered and watchable.' },
-                    { label: 'Goals & Habits', desc: 'Strategy outputs as instrumented, trackable commitments with a cadence.' },
+                    { label: 'Goals & Habits', desc: 'Four shapes, each with its own span: a habit for weeks, a number for months, an achievement within a year, a limit you stay within for good.' },
+                    { label: 'Goals & OKRs', desc: 'For business Themes: the year\'s Goals set the destination, and quarterly OKRs are the 90-day steps toward them.' },
                   ].map(v => (
                     <div key={v.label} className="bg-stone border border-bone rounded-xl p-4">
                       <p className="font-medium text-sm text-ink mb-1.5">{v.label}</p>
@@ -285,9 +286,9 @@ export default function MethodPage() {
               {[
                 { name: 'The Daily', time: '5 min morning + 3 min evening', altitude: '0 ft — ground', desc: 'Set and close the day. Surface Do Today(1) and Doing(7).' },
                 { name: 'The Review', time: '30–45 min weekly', altitude: '5k ft — tactical', desc: 'The most important rhythm. Capture catch-up, Done audit, Doing(7) reset, Theme glance.' },
-                { name: 'The Tune-Up', time: '60–90 min monthly', altitude: 'Mid-high', desc: 'Wheel re-rate, Mega Do review, Goal check, Knowledge sweep.' },
-                { name: 'The Reset', time: '2–3 hours quarterly', altitude: '10k ft — strategic', desc: 'Full Strategy refresh. Mega Do harvest. Three priority Mega Dos for the next quarter.' },
-                { name: 'The Re-Authoring', time: 'Full day annually', altitude: 'Stratosphere', desc: 'Read last year\'s Script. Watch last year\'s Story. Revisit your Values and all three ACTs. Re-author.' },
+                { name: 'The Tune-Up', time: '60–90 min monthly', altitude: 'Mid-high', desc: 'Wheel re-rate, Mega Do review, Goal check (including the limits you keep within), Knowledge sweep.' },
+                { name: 'The Reset', time: '2–3 hours quarterly', altitude: '10k ft — strategic', desc: 'Full Strategy refresh. Score the quarter\'s OKRs and set the next. Mega Do harvest. Three priority Mega Dos for the next quarter.' },
+                { name: 'The Re-Authoring', time: 'Full day annually', altitude: 'Stratosphere', desc: 'Read last year\'s Script. Watch last year\'s Story. Revisit your Values and all three ACTs. Re-author, and set the year\'s Goals.' },
               ].map((r, i) => (
                 <div key={r.name} className={`py-5 flex items-baseline gap-6 ${i < 4 ? 'border-b border-bone' : ''}`}>
                   <div className="w-28 flex-shrink-0">
